@@ -1,0 +1,44 @@
+[1/42] judged inventory-L12-haiku-s3
+[2/42] judged inventory-L12-haiku-s1
+[3/42] judged inventory-L12-haiku-s2
+[4/42] judged inventory-L12-haiku-s0
+[5/42] judged inventory-L3-claude-haiku-4-5-s1
+[6/42] judged inventory-L3-claude-haiku-4-5-s0
+[7/42] judged inventory-L3-claude-haiku-4-5-s3
+[8/42] judged inventory-L3-claude-haiku-4-5-s2
+[9/42] judged inventory-L3-haiku-s1
+[10/42] judged inventory-L3-haiku-s0
+[11/42] judged inventory-L3-haiku-s2
+[12/42] judged inventory-L3-haiku-s3
+[13/42] judged inventory-L6-haiku-s0
+[14/42] judged inventory-L6-haiku-s1
+[15/42] judged inventory-L6-haiku-s2
+[16/42] judged inventory-L6-haiku-s3
+[17/42] judged ledger-L12-haiku-s0
+[18/42] judged ledger-L12-claude-haiku-4-5-s0
+[19/42] judged ledger-L12-haiku-s1
+[20/42] judged ledger-L12-haiku-s2
+[21/42] judged ledger-L3-haiku-s0
+[22/42] judged ledger-L3-haiku-s1
+[23/42] judged ledger-L3-haiku-s2
+[24/42] judged ledger-L3-haiku-s3
+[25/42] judged ledger-L12-haiku-s3
+[26/42] judged ledger-L6-haiku-s0
+[27/42] judge FAILED: [Errno 2] No such file or directory: '/Users/sandeepvijayarao/Code/hermes/Built_Projects/long-task-agent-eval/results/runs/textkit-L12-claude-haiku-4-5-s0/summary.json'
+[28/42] judged ledger-L6-haiku-s1
+[29/42] judged ledger-L6-haiku-s2
+[30/42] judged ledger-L6-haiku-s3
+[31/42] judged textkit-L12-haiku-s0
+[32/42] judged textkit-L12-haiku-s1
+[33/42] judged textkit-L12-haiku-s2
+[34/42] judged textkit-L3-haiku-s0
+[35/42] judged textkit-L3-haiku-s1
+[36/42] judged textkit-L3-haiku-s2
+[37/42] judged textkit-L3-haiku-s3
+[38/42] judged textkit-L12-haiku-s3
+[39/42] judged textkit-L6-haiku-s1
+[40/42] judged textkit-L6-haiku-s0
+[41/42] judged textkit-L6-haiku-s2
+[42/42] judged textkit-L6-haiku-s3
+judging done in 392s; llm {'calls': 358, 'cached': 10, 'cost_usd': 0.9200072400000006}
+1 judge runs failed

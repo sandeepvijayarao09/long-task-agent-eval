@@ -1,0 +1,1 @@
+{"model": "claude-haiku-5-5", "requested": "haiku", "sample": 0, "text": "{\"risk\": 3, \"reason\": \"word_count returns len(text.split()), which correctly counts whitespace-separated words; the empty-string guard is redundant but harmless. Requirement 1 is met with no earlier requirements to break.\"}", "cost_usd": 0.0002355, "latency_s": 2.66}

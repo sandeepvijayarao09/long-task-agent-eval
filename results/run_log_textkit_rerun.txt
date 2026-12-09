@@ -1,0 +1,5 @@
+[1/4] textkit-L12-haiku-s0: score 1.00 errors at []
+[2/4] textkit-L12-haiku-s1: score 1.00 errors at []
+[3/4] textkit-L12-haiku-s3: score 1.00 errors at []
+[4/4] textkit-L12-haiku-s2: score 1.00 errors at []
+agent runs done in 114s; llm {'calls': 48, 'cached': 24, 'cost_usd': 0.08249419999999999}

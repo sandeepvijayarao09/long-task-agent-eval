@@ -1,0 +1,1 @@
+{"model": "claude-haiku-5-5", "requested": "haiku", "sample": 0, "text": "{\"risk\": 3, \"reason\": \"Implementation correctly counts whitespace-separated words via str.split(); empty and whitespace-only strings return 0. Requirement met with no earlier requirements to break.\"}", "cost_usd": 0.0002218, "latency_s": 2.25}
