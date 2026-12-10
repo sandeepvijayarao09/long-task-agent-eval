@@ -51,7 +51,7 @@ Full rationale and limits: [docs/design.md](docs/design.md).
 
 ```bash
 uv sync --extra dev
-uv run pytest -q                                   # 19 tests: checks, labelling, judge parsing, sampler, stats, fake-agent e2e
+uv run pytest -q                                   # 22 tests: checks, labelling, judge parsing, sampler, stats, fake-agent e2e, RESULTS.md vs report.json
 LTE_REPLAY=1 bash scripts/run_experiment.sh        # rebuild results/ from the cache, no model calls
 ```
 

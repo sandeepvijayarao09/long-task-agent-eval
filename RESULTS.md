@@ -63,8 +63,10 @@ On the haiku-4-5 runs only (the ones with failures), Sonnet's run agreement is 3
 Item accuracy is high mostly because 95% of items pass (477/504); kappa is the more honest number.
 
 **Calibration.** The pass threshold on the judge's confidence was tuned on half the runs and tested on the other half
-(2 folds). It did not help: Sonnet held-out accuracy was 96.0% and 96.4% at thresholds 0.50 and 0.35, the same as the
-raw verdict, and held-out kappa was 0.62 and 0.55. The raw verdict is already the best operating point here.
+(2 folds). It did not help: Sonnet's tuned thresholds were 0.15 and 0.25, with held-out accuracy 96.8% and 95.6%
+(raw verdict 96.0%) and held-out kappa 0.54 and 0.54, below the raw verdict's 0.62. Haiku's were 0.50 and 0.35, with
+held-out accuracy 96.0% and 96.4% and kappa 0.62 and 0.55 (raw 96.4%, 0.64). The raw verdict is already the best
+operating point here (`judges.*.calibrated_threshold_2fold` in `results/report.json`).
 
 **Hand labels: TBD.** No human labels have been collected yet. `lte label <run_id>` records them in
 `labels/human.jsonl`, and the report then adds human-vs-check and judge-vs-human agreement.
