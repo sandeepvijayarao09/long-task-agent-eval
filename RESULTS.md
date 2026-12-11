@@ -101,3 +101,20 @@ Pool: all 504 steps, 26 of them new errors (5.2%). The reviewer reads the top-sc
   95% CI 83-96%; item kappa 0.62). Hand-label agreement: TBD.
 * Designed a step sampler that caught 88.5% (23/26) of new agent errors while reviewing only 30% of steps
   (random sampling: 31%).
+
+## Addendum, 2026-12-11: confidence intervals and a small fresh sample
+
+The headline numbers above (from `results/report.json`) are unchanged. `scripts/expanded_stats.py` adds CIs from the
+repo's own stats code:
+
+* LLM step risk on the original pool: recall at 30% = 23/26, Wilson 95% CI [71.0, 96.0]; AUROC 0.91, run-clustered
+  bootstrap CI [0.84, 0.97].
+* Sonnet judge: 66/72 runs, Wilson CI [83.0, 96.1]; item kappa 0.62 [0.41, 0.78].
+
+A fresh live sample (`claude-haiku-4-5`, L=12, sample 4, 3 runs, 36 steps; responses in `cache/llm/`) was added on
+2026-12-11. Nothing was tuned on it. It has 4 new-error steps, and the LLM risk ranking catches all 4 at a 30%
+budget (AUROC 0.98). The Sonnet judge agrees with the checks on 2 of 3 runs. With all 75 runs: recall at 30% =
+27/30 = 90.0% [74.4, 96.5], AUROC 0.91 [0.86, 0.97], and Sonnet run agreement 68/75 = 90.7% [82.0, 95.4].
+These are in `results/expanded-2026-12-11/` (`headline_cis.json`, plus `report.json` and plots for the 75-run set).
+A larger re-run of 72 more Haiku 4.5 runs (samples 4-11) was completed, but its responses were lost before they were
+committed, so it is not reported here.

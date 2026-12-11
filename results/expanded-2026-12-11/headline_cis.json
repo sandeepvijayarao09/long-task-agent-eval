@@ -1,0 +1,1101 @@
+{
+ "original_s0-3": {
+  "runs": 72,
+  "sampler": {
+   "n_steps": 504,
+   "n_errors": 26,
+   "n_runs": 72,
+   "strategies": {
+    "last_steps": {
+     "recall_at_0.3": 0.4615,
+     "caught": 12,
+     "errors": 26,
+     "recall_ci95_wilson": [
+      0.2876,
+      0.6454
+     ],
+     "recall_ci95_boot": [
+      0.2999,
+      0.6667
+     ],
+     "auroc": 0.5617,
+     "auroc_ci95_boot": [
+      0.4782,
+      0.6759
+     ],
+     "budget_for_90pct_recall": 0.8452,
+     "budget_for_90pct_recall_ci95_boot": [
+      0.6071,
+      0.8634
+     ]
+    },
+    "heuristic": {
+     "recall_at_0.3": 0.3077,
+     "caught": 8,
+     "errors": 26,
+     "recall_ci95_wilson": [
+      0.165,
+      0.4999
+     ],
+     "recall_ci95_boot": [
+      0.1176,
+      0.4286
+     ],
+     "auroc": 0.4552,
+     "auroc_ci95_boot": [
+      0.2711,
+      0.5811
+     ],
+     "budget_for_90pct_recall": 0.879,
+     "budget_for_90pct_recall_ci95_boot": [
+      0.8788,
+      0.9792
+     ]
+    },
+    "llm_risk": {
+     "recall_at_0.3": 0.8846,
+     "caught": 23,
+     "errors": 26,
+     "recall_ci95_wilson": [
+      0.7102,
+      0.96
+     ],
+     "recall_ci95_boot": [
+      0.7736,
+      1.0
+     ],
+     "auroc": 0.909,
+     "auroc_ci95_boot": [
+      0.8445,
+      0.9707
+     ],
+     "budget_for_90pct_recall": 0.3532,
+     "budget_for_90pct_recall_ci95_boot": [
+      0.1347,
+      0.7975
+     ]
+    },
+    "combined_lofo": {
+     "recall_at_0.3": 0.8462,
+     "caught": 22,
+     "errors": 26,
+     "recall_ci95_wilson": [
+      0.6647,
+      0.9385
+     ],
+     "recall_ci95_boot": [
+      0.7222,
+      0.9643
+     ],
+     "auroc": 0.8707,
+     "auroc_ci95_boot": [
+      0.7794,
+      0.9492
+     ],
+     "budget_for_90pct_recall": 0.6825,
+     "budget_for_90pct_recall_ci95_boot": [
+      0.0807,
+      0.9068
+     ]
+    }
+   }
+  },
+  "judges": {
+   "sonnet": {
+    "runs": 72,
+    "run_agreement_k": 66,
+    "run_agreement": 0.9167,
+    "run_agreement_ci95_wilson": [
+     0.8299,
+     0.9612
+    ],
+    "item_accuracy": 0.9603,
+    "item_kappa": 0.6219,
+    "item_kappa_ci95_boot": [
+     0.4083,
+     0.7799
+    ],
+    "confusion": {
+     "judge_pass_oracle_pass": 466,
+     "judge_pass_oracle_fail": 9,
+     "judge_fail_oracle_pass": 11,
+     "judge_fail_oracle_fail": 18
+    }
+   },
+   "haiku": {
+    "runs": 72,
+    "run_agreement_k": 62,
+    "run_agreement": 0.8611,
+    "run_agreement_ci95_wilson": [
+     0.7629,
+     0.9228
+    ],
+    "item_accuracy": 0.9643,
+    "item_kappa": 0.635,
+    "item_kappa_ci95_boot": [
+     0.4025,
+     0.7888
+    ],
+    "confusion": {
+     "judge_pass_oracle_pass": 469,
+     "judge_pass_oracle_fail": 10,
+     "judge_fail_oracle_pass": 8,
+     "judge_fail_oracle_fail": 17
+    }
+   }
+  },
+  "judges_by_agent": {
+   "claude-haiku-4-5": {
+    "sonnet": {
+     "runs": 36,
+     "run_agreement_k": 31,
+     "run_agreement": 0.8611,
+     "run_agreement_ci95_wilson": [
+      0.7134,
+      0.9392
+     ],
+     "item_accuracy": 0.9246,
+     "item_kappa": 0.6122,
+     "item_kappa_ci95_boot": [
+      0.4015,
+      0.767
+     ],
+     "confusion": {
+      "judge_pass_oracle_pass": 215,
+      "judge_pass_oracle_fail": 9,
+      "judge_fail_oracle_pass": 10,
+      "judge_fail_oracle_fail": 18
+     }
+    },
+    "haiku": {
+     "runs": 36,
+     "run_agreement_k": 28,
+     "run_agreement": 0.7778,
+     "run_agreement_ci95_wilson": [
+      0.6191,
+      0.8828
+     ],
+     "item_accuracy": 0.9365,
+     "item_kappa": 0.645,
+     "item_kappa_ci95_boot": [
+      0.4116,
+      0.8008
+     ],
+     "confusion": {
+      "judge_pass_oracle_pass": 219,
+      "judge_pass_oracle_fail": 10,
+      "judge_fail_oracle_pass": 6,
+      "judge_fail_oracle_fail": 17
+     }
+    }
+   },
+   "haiku": {
+    "sonnet": {
+     "runs": 36,
+     "run_agreement_k": 35,
+     "run_agreement": 0.9722,
+     "run_agreement_ci95_wilson": [
+      0.8583,
+      0.9951
+     ],
+     "item_accuracy": 0.996,
+     "item_kappa": 0.0,
+     "item_kappa_ci95_boot": [
+      0.0,
+      0.0
+     ],
+     "confusion": {
+      "judge_pass_oracle_pass": 251,
+      "judge_pass_oracle_fail": 0,
+      "judge_fail_oracle_pass": 1,
+      "judge_fail_oracle_fail": 0
+     }
+    },
+    "haiku": {
+     "runs": 36,
+     "run_agreement_k": 34,
+     "run_agreement": 0.9444,
+     "run_agreement_ci95_wilson": [
+      0.8186,
+      0.9846
+     ],
+     "item_accuracy": 0.9921,
+     "item_kappa": 0.0,
+     "item_kappa_ci95_boot": [
+      0.0,
+      0.0
+     ],
+     "confusion": {
+      "judge_pass_oracle_pass": 250,
+      "judge_pass_oracle_fail": 0,
+      "judge_fail_oracle_pass": 2,
+      "judge_fail_oracle_fail": 0
+     }
+    }
+   }
+  },
+  "sampler_by_agent": {
+   "claude-haiku-4-5": {
+    "n_steps": 252,
+    "n_errors": 26,
+    "n_runs": 36,
+    "strategies": {
+     "last_steps": {
+      "recall_at_0.3": 0.4615,
+      "caught": 12,
+      "errors": 26,
+      "recall_ci95_wilson": [
+       0.2876,
+       0.6454
+      ],
+      "recall_ci95_boot": [
+       0.2941,
+       0.6667
+      ],
+      "auroc": 0.5545,
+      "auroc_ci95_boot": [
+       0.4649,
+       0.6685
+      ],
+      "budget_for_90pct_recall": 0.8373,
+      "budget_for_90pct_recall_ci95_boot": [
+       0.599,
+       0.8619
+      ]
+     },
+     "heuristic": {
+      "recall_at_0.3": 0.3846,
+      "caught": 10,
+      "errors": 26,
+      "recall_ci95_wilson": [
+       0.2243,
+       0.5747
+      ],
+      "recall_ci95_boot": [
+       0.1875,
+       0.5294
+      ],
+      "auroc": 0.533,
+      "auroc_ci95_boot": [
+       0.3726,
+       0.6553
+      ],
+      "budget_for_90pct_recall": 0.7937,
+      "budget_for_90pct_recall_ci95_boot": [
+       0.7939,
+       0.9729
+      ]
+     },
+     "llm_risk": {
+      "recall_at_0.3": 0.8846,
+      "caught": 23,
+      "errors": 26,
+      "recall_ci95_wilson": [
+       0.7102,
+       0.96
+      ],
+      "recall_ci95_boot": [
+       0.7368,
+       1.0
+      ],
+      "auroc": 0.8989,
+      "auroc_ci95_boot": [
+       0.8282,
+       0.9638
+      ],
+      "budget_for_90pct_recall": 0.4365,
+      "budget_for_90pct_recall_ci95_boot": [
+       0.1807,
+       0.808
+      ]
+     },
+     "combined_lofo": {
+      "recall_at_0.3": 0.8077,
+      "caught": 21,
+      "errors": 26,
+      "recall_ci95_wilson": [
+       0.6212,
+       0.9149
+      ],
+      "recall_ci95_boot": [
+       0.6471,
+       0.9412
+      ],
+      "auroc": 0.8094,
+      "auroc_ci95_boot": [
+       0.693,
+       0.9102
+      ],
+      "budget_for_90pct_recall": 0.9286,
+      "budget_for_90pct_recall_ci95_boot": [
+       0.2121,
+       0.9722
+      ]
+     }
+    }
+   },
+   "haiku": {
+    "n_steps": 252,
+    "n_errors": 0,
+    "n_runs": 36,
+    "strategies": {}
+   }
+  },
+  "success": {
+   "claude-haiku-4-5": {
+    "3": {
+     "success": 11,
+     "runs": 12,
+     "ci95": [
+      0.6461,
+      0.9851
+     ]
+    },
+    "6": {
+     "success": 9,
+     "runs": 12,
+     "ci95": [
+      0.4677,
+      0.9111
+     ]
+    },
+    "12": {
+     "success": 2,
+     "runs": 12,
+     "ci95": [
+      0.047,
+      0.448
+     ]
+    }
+   },
+   "haiku": {
+    "3": {
+     "success": 12,
+     "runs": 12,
+     "ci95": [
+      0.7575,
+      1.0
+     ]
+    },
+    "6": {
+     "success": 12,
+     "runs": 12,
+     "ci95": [
+      0.7575,
+      1.0
+     ]
+    },
+    "12": {
+     "success": 12,
+     "runs": 12,
+     "ci95": [
+      0.7575,
+      1.0
+     ]
+    }
+   }
+  }
+ },
+ "new_s4plus": {
+  "runs": 3,
+  "sampler": {
+   "n_steps": 36,
+   "n_errors": 4,
+   "n_runs": 3,
+   "strategies": {
+    "last_steps": {
+     "recall_at_0.3": 0.75,
+     "caught": 3,
+     "errors": 4,
+     "recall_ci95_wilson": [
+      0.3006,
+      0.9544
+     ],
+     "recall_ci95_boot": [
+      0.6667,
+      1.0
+     ],
+     "auroc": 0.7266,
+     "auroc_ci95_boot": [
+      0.6768,
+      0.8286
+     ],
+     "budget_for_90pct_recall": 0.7778,
+     "budget_for_90pct_recall_ci95_boot": [
+      0.1944,
+      0.8333
+     ]
+    },
+    "heuristic": {
+     "recall_at_0.3": 0.25,
+     "caught": 1,
+     "errors": 4,
+     "recall_ci95_wilson": [
+      0.0456,
+      0.6994
+     ],
+     "recall_ci95_boot": [
+      0.0,
+      0.5714
+     ],
+     "auroc": 0.4922,
+     "auroc_ci95_boot": [
+      0.1,
+      0.6852
+     ],
+     "budget_for_90pct_recall": 0.9444,
+     "budget_for_90pct_recall_ci95_boot": [
+      0.8056,
+      1.0
+     ]
+    },
+    "llm_risk": {
+     "recall_at_0.3": 1.0,
+     "caught": 4,
+     "errors": 4,
+     "recall_ci95_wilson": [
+      0.5101,
+      1.0
+     ],
+     "recall_ci95_boot": [
+      0.8889,
+      1.0
+     ],
+     "auroc": 0.9766,
+     "auroc_ci95_boot": [
+      0.9495,
+      1.0
+     ],
+     "budget_for_90pct_recall": 0.1944,
+     "budget_for_90pct_recall_ci95_boot": [
+      0.0278,
+      0.3333
+     ]
+    },
+    "combined_lofo": {
+     "recall_at_0.3": 0.5,
+     "caught": 2,
+     "errors": 4,
+     "recall_ci95_wilson": [
+      0.15,
+      0.85
+     ],
+     "recall_ci95_boot": [
+      0.3333,
+      1.0
+     ],
+     "auroc": 0.5547,
+     "auroc_ci95_boot": [
+      0.404,
+      1.0
+     ],
+     "budget_for_90pct_recall": 0.9722,
+     "budget_for_90pct_recall_ci95_boot": [
+      0.0278,
+      0.9722
+     ]
+    }
+   }
+  },
+  "judges": {
+   "sonnet": {
+    "runs": 3,
+    "run_agreement_k": 2,
+    "run_agreement": 0.6667,
+    "run_agreement_ci95_wilson": [
+     0.2077,
+     0.9385
+    ],
+    "item_accuracy": 0.9167,
+    "item_kappa": 0.5263,
+    "item_kappa_ci95_boot": [
+     0.0,
+     1.0
+    ],
+    "confusion": {
+     "judge_pass_oracle_pass": 31,
+     "judge_pass_oracle_fail": 1,
+     "judge_fail_oracle_pass": 2,
+     "judge_fail_oracle_fail": 2
+    }
+   },
+   "haiku": {
+    "runs": 3,
+    "run_agreement_k": 3,
+    "run_agreement": 1.0,
+    "run_agreement_ci95_wilson": [
+     0.4385,
+     1.0
+    ],
+    "item_accuracy": 0.9722,
+    "item_kappa": 0.7857,
+    "item_kappa_ci95_boot": [
+     0.625,
+     1.0
+    ],
+    "confusion": {
+     "judge_pass_oracle_pass": 33,
+     "judge_pass_oracle_fail": 1,
+     "judge_fail_oracle_pass": 0,
+     "judge_fail_oracle_fail": 2
+    }
+   }
+  },
+  "judges_by_agent": {
+   "claude-haiku-4-5": {
+    "sonnet": {
+     "runs": 3,
+     "run_agreement_k": 2,
+     "run_agreement": 0.6667,
+     "run_agreement_ci95_wilson": [
+      0.2077,
+      0.9385
+     ],
+     "item_accuracy": 0.9167,
+     "item_kappa": 0.5263,
+     "item_kappa_ci95_boot": [
+      0.0,
+      1.0
+     ],
+     "confusion": {
+      "judge_pass_oracle_pass": 31,
+      "judge_pass_oracle_fail": 1,
+      "judge_fail_oracle_pass": 2,
+      "judge_fail_oracle_fail": 2
+     }
+    },
+    "haiku": {
+     "runs": 3,
+     "run_agreement_k": 3,
+     "run_agreement": 1.0,
+     "run_agreement_ci95_wilson": [
+      0.4385,
+      1.0
+     ],
+     "item_accuracy": 0.9722,
+     "item_kappa": 0.7857,
+     "item_kappa_ci95_boot": [
+      0.625,
+      1.0
+     ],
+     "confusion": {
+      "judge_pass_oracle_pass": 33,
+      "judge_pass_oracle_fail": 1,
+      "judge_fail_oracle_pass": 0,
+      "judge_fail_oracle_fail": 2
+     }
+    }
+   }
+  },
+  "sampler_by_agent": {
+   "claude-haiku-4-5": {
+    "n_steps": 36,
+    "n_errors": 4,
+    "n_runs": 3,
+    "strategies": {
+     "last_steps": {
+      "recall_at_0.3": 0.75,
+      "caught": 3,
+      "errors": 4,
+      "recall_ci95_wilson": [
+       0.3006,
+       0.9544
+      ],
+      "recall_ci95_boot": [
+       0.6667,
+       1.0
+      ],
+      "auroc": 0.7266,
+      "auroc_ci95_boot": [
+       0.6768,
+       0.8286
+      ],
+      "budget_for_90pct_recall": 0.7778,
+      "budget_for_90pct_recall_ci95_boot": [
+       0.1944,
+       0.8333
+      ]
+     },
+     "heuristic": {
+      "recall_at_0.3": 0.25,
+      "caught": 1,
+      "errors": 4,
+      "recall_ci95_wilson": [
+       0.0456,
+       0.6994
+      ],
+      "recall_ci95_boot": [
+       0.0,
+       0.5714
+      ],
+      "auroc": 0.4922,
+      "auroc_ci95_boot": [
+       0.1,
+       0.6852
+      ],
+      "budget_for_90pct_recall": 0.9444,
+      "budget_for_90pct_recall_ci95_boot": [
+       0.8056,
+       1.0
+      ]
+     },
+     "llm_risk": {
+      "recall_at_0.3": 1.0,
+      "caught": 4,
+      "errors": 4,
+      "recall_ci95_wilson": [
+       0.5101,
+       1.0
+      ],
+      "recall_ci95_boot": [
+       0.8889,
+       1.0
+      ],
+      "auroc": 0.9766,
+      "auroc_ci95_boot": [
+       0.9495,
+       1.0
+      ],
+      "budget_for_90pct_recall": 0.1944,
+      "budget_for_90pct_recall_ci95_boot": [
+       0.0278,
+       0.3333
+      ]
+     },
+     "combined_lofo": {
+      "recall_at_0.3": 0.5,
+      "caught": 2,
+      "errors": 4,
+      "recall_ci95_wilson": [
+       0.15,
+       0.85
+      ],
+      "recall_ci95_boot": [
+       0.3333,
+       1.0
+      ],
+      "auroc": 0.5547,
+      "auroc_ci95_boot": [
+       0.404,
+       1.0
+      ],
+      "budget_for_90pct_recall": 0.9722,
+      "budget_for_90pct_recall_ci95_boot": [
+       0.0278,
+       0.9722
+      ]
+     }
+    }
+   }
+  },
+  "success": {
+   "claude-haiku-4-5": {
+    "12": {
+     "success": 1,
+     "runs": 3,
+     "ci95": [
+      0.0615,
+      0.7923
+     ]
+    }
+   }
+  }
+ },
+ "all": {
+  "runs": 75,
+  "sampler": {
+   "n_steps": 540,
+   "n_errors": 30,
+   "n_runs": 75,
+   "strategies": {
+    "last_steps": {
+     "recall_at_0.3": 0.5,
+     "caught": 15,
+     "errors": 30,
+     "recall_ci95_wilson": [
+      0.3315,
+      0.6685
+     ],
+     "recall_ci95_boot": [
+      0.3513,
+      0.6858
+     ],
+     "auroc": 0.5719,
+     "auroc_ci95_boot": [
+      0.4969,
+      0.6668
+     ],
+     "budget_for_90pct_recall": 0.8333,
+     "budget_for_90pct_recall_ci95_boot": [
+      0.6033,
+      0.8525
+     ]
+    },
+    "heuristic": {
+     "recall_at_0.3": 0.3,
+     "caught": 9,
+     "errors": 30,
+     "recall_ci95_wilson": [
+      0.1666,
+      0.4788
+     ],
+     "recall_ci95_boot": [
+      0.1333,
+      0.4103
+     ],
+     "auroc": 0.4539,
+     "auroc_ci95_boot": [
+      0.2981,
+      0.5673
+     ],
+     "budget_for_90pct_recall": 0.8759,
+     "budget_for_90pct_recall_ci95_boot": [
+      0.8829,
+      0.9775
+     ]
+    },
+    "llm_risk": {
+     "recall_at_0.3": 0.9,
+     "caught": 27,
+     "errors": 30,
+     "recall_ci95_wilson": [
+      0.7438,
+      0.9654
+     ],
+     "recall_ci95_boot": [
+      0.8,
+      1.0
+     ],
+     "auroc": 0.9141,
+     "auroc_ci95_boot": [
+      0.8587,
+      0.9706
+     ],
+     "budget_for_90pct_recall": 0.2481,
+     "budget_for_90pct_recall_ci95_boot": [
+      0.1248,
+      0.7731
+     ]
+    },
+    "combined_lofo": {
+     "recall_at_0.3": 0.8333,
+     "caught": 25,
+     "errors": 30,
+     "recall_ci95_wilson": [
+      0.6644,
+      0.9266
+     ],
+     "recall_ci95_boot": [
+      0.7143,
+      0.9474
+     ],
+     "auroc": 0.8663,
+     "auroc_ci95_boot": [
+      0.7858,
+      0.9425
+     ],
+     "budget_for_90pct_recall": 0.5222,
+     "budget_for_90pct_recall_ci95_boot": [
+      0.0955,
+      0.9188
+     ]
+    }
+   }
+  },
+  "judges": {
+   "sonnet": {
+    "runs": 75,
+    "run_agreement_k": 68,
+    "run_agreement": 0.9067,
+    "run_agreement_ci95_wilson": [
+     0.8197,
+     0.9541
+    ],
+    "item_accuracy": 0.9574,
+    "item_kappa": 0.6124,
+    "item_kappa_ci95_boot": [
+     0.416,
+     0.752
+    ],
+    "confusion": {
+     "judge_pass_oracle_pass": 497,
+     "judge_pass_oracle_fail": 10,
+     "judge_fail_oracle_pass": 13,
+     "judge_fail_oracle_fail": 20
+    }
+   },
+   "haiku": {
+    "runs": 75,
+    "run_agreement_k": 65,
+    "run_agreement": 0.8667,
+    "run_agreement_ci95_wilson": [
+     0.7717,
+     0.9259
+    ],
+    "item_accuracy": 0.9648,
+    "item_kappa": 0.6481,
+    "item_kappa_ci95_boot": [
+     0.4548,
+     0.7846
+    ],
+    "confusion": {
+     "judge_pass_oracle_pass": 502,
+     "judge_pass_oracle_fail": 11,
+     "judge_fail_oracle_pass": 8,
+     "judge_fail_oracle_fail": 19
+    }
+   }
+  },
+  "judges_by_agent": {
+   "claude-haiku-4-5": {
+    "sonnet": {
+     "runs": 39,
+     "run_agreement_k": 33,
+     "run_agreement": 0.8462,
+     "run_agreement_ci95_wilson": [
+      0.7027,
+      0.9275
+     ],
+     "item_accuracy": 0.9236,
+     "item_kappa": 0.6024,
+     "item_kappa_ci95_boot": [
+      0.4129,
+      0.7462
+     ],
+     "confusion": {
+      "judge_pass_oracle_pass": 246,
+      "judge_pass_oracle_fail": 10,
+      "judge_fail_oracle_pass": 12,
+      "judge_fail_oracle_fail": 20
+     }
+    },
+    "haiku": {
+     "runs": 39,
+     "run_agreement_k": 31,
+     "run_agreement": 0.7949,
+     "run_agreement_ci95_wilson": [
+      0.6447,
+      0.8922
+     ],
+     "item_accuracy": 0.941,
+     "item_kappa": 0.6586,
+     "item_kappa_ci95_boot": [
+      0.4631,
+      0.801
+     ],
+     "confusion": {
+      "judge_pass_oracle_pass": 252,
+      "judge_pass_oracle_fail": 11,
+      "judge_fail_oracle_pass": 6,
+      "judge_fail_oracle_fail": 19
+     }
+    }
+   },
+   "haiku": {
+    "sonnet": {
+     "runs": 36,
+     "run_agreement_k": 35,
+     "run_agreement": 0.9722,
+     "run_agreement_ci95_wilson": [
+      0.8583,
+      0.9951
+     ],
+     "item_accuracy": 0.996,
+     "item_kappa": 0.0,
+     "item_kappa_ci95_boot": [
+      0.0,
+      0.0
+     ],
+     "confusion": {
+      "judge_pass_oracle_pass": 251,
+      "judge_pass_oracle_fail": 0,
+      "judge_fail_oracle_pass": 1,
+      "judge_fail_oracle_fail": 0
+     }
+    },
+    "haiku": {
+     "runs": 36,
+     "run_agreement_k": 34,
+     "run_agreement": 0.9444,
+     "run_agreement_ci95_wilson": [
+      0.8186,
+      0.9846
+     ],
+     "item_accuracy": 0.9921,
+     "item_kappa": 0.0,
+     "item_kappa_ci95_boot": [
+      0.0,
+      0.0
+     ],
+     "confusion": {
+      "judge_pass_oracle_pass": 250,
+      "judge_pass_oracle_fail": 0,
+      "judge_fail_oracle_pass": 2,
+      "judge_fail_oracle_fail": 0
+     }
+    }
+   }
+  },
+  "sampler_by_agent": {
+   "claude-haiku-4-5": {
+    "n_steps": 288,
+    "n_errors": 30,
+    "n_runs": 39,
+    "strategies": {
+     "last_steps": {
+      "recall_at_0.3": 0.5,
+      "caught": 15,
+      "errors": 30,
+      "recall_ci95_wilson": [
+       0.3315,
+       0.6685
+      ],
+      "recall_ci95_boot": [
+       0.3529,
+       0.6876
+      ],
+      "auroc": 0.5813,
+      "auroc_ci95_boot": [
+       0.503,
+       0.6861
+      ],
+      "budget_for_90pct_recall": 0.8438,
+      "budget_for_90pct_recall_ci95_boot": [
+       0.5871,
+       0.8635
+      ]
+     },
+     "heuristic": {
+      "recall_at_0.3": 0.3667,
+      "caught": 11,
+      "errors": 30,
+      "recall_ci95_wilson": [
+       0.2187,
+       0.5449
+      ],
+      "recall_ci95_boot": [
+       0.1923,
+       0.5
+      ],
+      "auroc": 0.5273,
+      "auroc_ci95_boot": [
+       0.3824,
+       0.6315
+      ],
+      "budget_for_90pct_recall": 0.7986,
+      "budget_for_90pct_recall_ci95_boot": [
+       0.8095,
+       0.9667
+      ]
+     },
+     "llm_risk": {
+      "recall_at_0.3": 0.8667,
+      "caught": 26,
+      "errors": 30,
+      "recall_ci95_wilson": [
+       0.7032,
+       0.9469
+      ],
+      "recall_ci95_boot": [
+       0.6875,
+       1.0
+      ],
+      "auroc": 0.8995,
+      "auroc_ci95_boot": [
+       0.8364,
+       0.96
+      ],
+      "budget_for_90pct_recall": 0.309,
+      "budget_for_90pct_recall_ci95_boot": [
+       0.2083,
+       0.7735
+      ]
+     },
+     "combined_lofo": {
+      "recall_at_0.3": 0.8,
+      "caught": 24,
+      "errors": 30,
+      "recall_ci95_wilson": [
+       0.6269,
+       0.905
+      ],
+      "recall_ci95_boot": [
+       0.6785,
+       0.9167
+      ],
+      "auroc": 0.8026,
+      "auroc_ci95_boot": [
+       0.7052,
+       0.8978
+      ],
+      "budget_for_90pct_recall": 0.934,
+      "budget_for_90pct_recall_ci95_boot": [
+       0.2103,
+       0.969
+      ]
+     }
+    }
+   },
+   "haiku": {
+    "n_steps": 252,
+    "n_errors": 0,
+    "n_runs": 36,
+    "strategies": {}
+   }
+  },
+  "success": {
+   "claude-haiku-4-5": {
+    "3": {
+     "success": 11,
+     "runs": 12,
+     "ci95": [
+      0.6461,
+      0.9851
+     ]
+    },
+    "6": {
+     "success": 9,
+     "runs": 12,
+     "ci95": [
+      0.4677,
+      0.9111
+     ]
+    },
+    "12": {
+     "success": 3,
+     "runs": 15,
+     "ci95": [
+      0.0705,
+      0.4519
+     ]
+    }
+   },
+   "haiku": {
+    "3": {
+     "success": 12,
+     "runs": 12,
+     "ci95": [
+      0.7575,
+      1.0
+     ]
+    },
+    "6": {
+     "success": 12,
+     "runs": 12,
+     "ci95": [
+      0.7575,
+      1.0
+     ]
+    },
+    "12": {
+     "success": 12,
+     "runs": 12,
+     "ci95": [
+      0.7575,
+      1.0
+     ]
+    }
+   }
+  }
+ }
+}
